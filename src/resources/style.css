@@ -1,0 +1,39 @@
+.root {
+    -fx-background-color: #fcf939;
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+.label {
+    -fx-text-fill: #1a1a1a;
+    -fx-font-weight: bold;
+}
+
+.text-area .content {
+    -fx-background-color: rgba(30, 30, 30, 0.6);
+}
+
+.text-area {
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Consolas";
+}
+
+#resultArea {
+    -fx-background-color: transparent;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-border-color: #333333;
+    -fx-border-width: 2;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 1;
+}
+
+#resultArea .content {
+    -fx-background-color: rgba(45, 45, 45, 0.8); 
+    -fx-background-radius: 13;
+    -fx-background-insets: 0; 
+}
+
+#resultArea .viewport {
+    -fx-background-color: transparent;
+}
